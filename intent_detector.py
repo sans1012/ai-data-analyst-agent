@@ -26,4 +26,9 @@ def detect_intent(question):
     elif "lowest" in q:
         intent = 'min'
     
+    elif 'by' in q:
+        intent = 'groupby'
+    
+    if "top" in q:
+        intent = 'top_n'
     return intent
